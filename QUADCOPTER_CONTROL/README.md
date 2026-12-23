@@ -185,3 +185,7 @@ $$\omega^2 = (M^T M)^{-1} M^T \begin{bmatrix} F \\ \tau_x \\ \tau_y \\ \tau_z \e
 [ASCEAS.1943-5525.0001336 (1).pdf](https://github.com/user-attachments/files/33455191/ASCEAS.1943-5525.0001336.1.pdf)
 
 [Control Strategies for 6-DOF Quadcopter UAVs_ Cascade PID Stabili (1).pdf](https://github.com/user-attachments/files/33455142/Control.Strategies.for.6-DOF.Quadcopter.UAVs_.Cascade.PID.Stabili.1.pdf)
+
+### Team Members
+- Vikas Sharma
+- Siddharta Moutri
